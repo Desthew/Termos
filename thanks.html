@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Дякуємо за замовлення!</title>
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1996452290936826');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1996452290936826&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
+  <div class="topbar" role="banner">
+    <div class="marquee" aria-label="Повідомлення">
+      <div class="marquee__track">
+        <span>Дякуємо! Ми вже обробляємо заявку</span><span>•</span>
+        <span>Перевірте дані — за потреби поверніться та виправте</span><span>•</span>
+        <span>Дякуємо! Ми вже обробляємо заявку</span><span>•</span>
+        <span>Перевірте дані — за потреби поверніться та виправте</span><span>•</span>
+      </div>
+    </div>
+  </div>
+
+  <main class="thanksMain">
+    <div class="container">
+      <div class="thanksCard reveal is-visible">
+        <div class="thanksIcon" aria-hidden="true">✓</div>
+        <h1 class="h1">Дякуємо за замовлення!</h1>
+        <p class="lead">Перевірте введені дані нижче. Якщо знайшли помилку — поверніться назад і виправте.</p>
+
+        <div class="summary" aria-label="Введені дані">
+          <div class="summary__row"><span>ПІБ</span><strong id="sumName">—</strong></div>
+          <div class="summary__row"><span>Телефон</span><strong id="sumPhone">—</strong></div>
+        </div>
+
+        <div class="thanksActions">
+          <button class="btn btn--ghost" id="goBack" type="button">Повернутись назад</button>
+          <a class="btn btn--primary" href="index.html#top">На головну</a>
+        </div>
+
+        <p class="muted" style="font-size:12px;margin:12px 0 0;">
+          Менеджер зв’яжеться з вами найближчим часом для підтвердження.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
